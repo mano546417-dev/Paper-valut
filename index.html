@@ -1,0 +1,113 @@
+# Paper-valut
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PAPER VAULT | Digital Bookstore</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f4ed;
+  color: #17243a;
+}
+header {
+  padding: 22px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #17243a;
+  color: white;
+}
+.logo { font-size: 23px; font-weight: bold; letter-spacing: 2px; }
+.hero {
+  padding: 65px 7%;
+  text-align: center;
+  background: #e9e2d3;
+}
+.hero h1 { font-size: 38px; margin-bottom: 12px; }
+.hero p { color: #555; }
+button {
+  border: 0;
+  background: #17243a;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+section { padding: 35px 7%; }
+.books {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(145px,1fr));
+  gap: 18px;
+}
+.book {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px #00000010;
+}
+.cover {
+  height: 145px;
+  background: #d9cbb4;
+  display: grid;
+  place-items: center;
+  font-size: 38px;
+  border-radius: 6px;
+}
+.price { font-weight: bold; }
+footer {
+  padding: 25px;
+  text-align: center;
+  background: #17243a;
+  color: white;
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">PAPER VAULT</div>
+  <div>📚 Books</div>
+</header>
+
+<div class="hero">
+  <h1>Knowledge at Your Fingertips.</h1>
+  <p>Discover digital books. Learn something new every day.</p>
+  <button onclick="document.getElementById('shop').scrollIntoView()">Explore Books</button>
+</div>
+
+<section id="shop">
+  <h2>Featured Ebooks</h2>
+  <div class="books">
+    <div class="book">
+      <div class="cover">📘</div>
+      <h3>Study Smarter</h3>
+      <p>Build better study habits.</p>
+      <p class="price">₹99</p>
+      <button onclick="alert('Coming soon!')">View Book</button>
+    </div>
+    <div class="book">
+      <div class="cover">📗</div>
+      <h3>Student Success</h3>
+      <p>Improve your productivity.</p>
+      <p class="price">₹149</p>
+      <button onclick="alert('Coming soon!')">View Book</button>
+    </div>
+    <div class="book">
+      <div class="cover">📙</div>
+      <h3>Career Starter</h3>
+      <p>Plan your professional future.</p>
+      <p class="price">₹99</p>
+      <button onclick="alert('Coming soon!')">View Book</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>PAPER VAULT © 2026</p>
+  <p>Read More. Learn More. Grow More.</p>
+</footer>
+</body>
+</html>
